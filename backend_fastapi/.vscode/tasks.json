@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start FastAPI Backend",
+			"type": "shell",
+			"command": "uvicorn app.main:app --reload",
+			"args": [],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
